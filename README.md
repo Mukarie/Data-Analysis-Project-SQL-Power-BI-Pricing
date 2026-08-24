@@ -10,7 +10,9 @@ For this project, I created a fictional coffee shop and analyzed a significant d
 **Objectives**
 
 •	Identify all products with a Gross Margin % (GMP) below 30%
+
 •	Create a dashboard showing year-on-year GMP, revenue by category, and product and region.
+
 •	Provide clear, data backed recommendations on which items require a price increase or discontinuation.
 
 
